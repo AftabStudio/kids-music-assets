@@ -4,7 +4,7 @@
     {
       "id": "cartoon",
       "title": "کارتون و سریال",
-      "count": 339
+      "count": 427
     },
     {
       "id": "lullaby",
@@ -6706,6 +6706,710 @@
       "audio": "traditional/464492.mp3",
       "text": "traditional/464492.txt",
       "size_kb": 1500
+    },
+    {
+      "id": "300173",
+      "title": "شهر آجیلی",
+      "genre": "cartoon",
+      "audio": "cartoon/300173.mp3",
+      "text": "cartoon/300173.txt",
+      "size_kb": 519
+    },
+    {
+      "id": "305251",
+      "title": "شکوفه های تابان",
+      "genre": "cartoon",
+      "audio": "cartoon/305251.mp3",
+      "text": "cartoon/305251.txt",
+      "size_kb": 351
+    },
+    {
+      "id": "301332",
+      "title": "آقای سکسه",
+      "genre": "cartoon",
+      "audio": "cartoon/301332.mp3",
+      "text": "cartoon/301332.txt",
+      "size_kb": 233
+    },
+    {
+      "id": "304075",
+      "title": "ماهی قرمز",
+      "genre": "cartoon",
+      "audio": "cartoon/304075.mp3",
+      "text": "cartoon/304075.txt",
+      "size_kb": 872
+    },
+    {
+      "id": "305168",
+      "title": "پسر",
+      "genre": "cartoon",
+      "audio": "cartoon/305168.mp3",
+      "text": "cartoon/305168.txt",
+      "size_kb": 546
+    },
+    {
+      "id": "300171",
+      "title": "پینوکیو",
+      "genre": "cartoon",
+      "audio": "cartoon/300171.mp3",
+      "text": "cartoon/300171.txt",
+      "size_kb": 382
+    },
+    {
+      "id": "300162",
+      "title": "پینگو",
+      "genre": "cartoon",
+      "audio": "cartoon/300162.mp3",
+      "text": "cartoon/300162.txt",
+      "size_kb": 84
+    },
+    {
+      "id": "301283",
+      "title": "زهره و زهرا",
+      "genre": "cartoon",
+      "audio": "cartoon/301283.mp3",
+      "text": "cartoon/301283.txt",
+      "size_kb": 525
+    },
+    {
+      "id": "301220",
+      "title": "مهاجران",
+      "genre": "cartoon",
+      "audio": "cartoon/301220.mp3",
+      "text": "cartoon/301220.txt",
+      "size_kb": 459
+    },
+    {
+      "id": "301242",
+      "title": "سیزده آدم برفی",
+      "genre": "cartoon",
+      "audio": "cartoon/301242.mp3",
+      "text": "cartoon/301242.txt",
+      "size_kb": 645
+    },
+    {
+      "id": "301197",
+      "title": "پسر شجاع",
+      "genre": "cartoon",
+      "audio": "cartoon/301197.mp3",
+      "text": "cartoon/301197.txt",
+      "size_kb": 421
+    },
+    {
+      "id": "301237",
+      "title": "مورچه و مورچه خوار",
+      "genre": "cartoon",
+      "audio": "cartoon/301237.mp3",
+      "text": "cartoon/301237.txt",
+      "size_kb": 166
+    },
+    {
+      "id": "301312",
+      "title": "کار و اندیشه",
+      "genre": "cartoon",
+      "audio": "cartoon/301312.mp3",
+      "text": "cartoon/301312.txt",
+      "size_kb": 560
+    },
+    {
+      "id": "301405",
+      "title": "بلفی و لیلیبیت",
+      "genre": "cartoon",
+      "audio": "cartoon/301405.mp3",
+      "text": "cartoon/301405.txt",
+      "size_kb": 262
+    },
+    {
+      "id": "301206",
+      "title": "زنان کوچک",
+      "genre": "cartoon",
+      "audio": "cartoon/301206.mp3",
+      "text": "cartoon/301206.txt",
+      "size_kb": 347
+    },
+    {
+      "id": "305094",
+      "title": "ترانه های عمو فیتیله ای ها",
+      "genre": "cartoon",
+      "audio": "cartoon/305094.mp3",
+      "text": "cartoon/305094.txt",
+      "size_kb": 907
+    },
+    {
+      "id": "304067",
+      "title": "دوستی",
+      "genre": "cartoon",
+      "audio": "cartoon/304067.mp3",
+      "text": "cartoon/304067.txt",
+      "size_kb": 968
+    },
+    {
+      "id": "300154",
+      "title": "اوگی و سوسک ها",
+      "genre": "cartoon",
+      "audio": "cartoon/300154.mp3",
+      "text": "cartoon/300154.txt",
+      "size_kb": 234
+    },
+    {
+      "id": "301192",
+      "title": "رکسیو",
+      "genre": "cartoon",
+      "audio": "cartoon/301192.mp3",
+      "text": "cartoon/301192.txt",
+      "size_kb": 254
+    },
+    {
+      "id": "301225",
+      "title": "ماجراهای مارکو پلو",
+      "genre": "cartoon",
+      "audio": "cartoon/301225.mp3",
+      "text": "cartoon/301225.txt",
+      "size_kb": 418
+    },
+    {
+      "id": "305133",
+      "title": "دید و بازدید",
+      "genre": "cartoon",
+      "audio": "cartoon/305133.mp3",
+      "text": "cartoon/305133.txt",
+      "size_kb": 582
+    },
+    {
+      "id": "304143",
+      "title": "تب و تاب",
+      "genre": "cartoon",
+      "audio": "cartoon/304143.mp3",
+      "text": "cartoon/304143.txt",
+      "size_kb": 618
+    },
+    {
+      "id": "301347",
+      "title": "گلنار",
+      "genre": "cartoon",
+      "audio": "cartoon/301347.mp3",
+      "text": "cartoon/301347.txt",
+      "size_kb": 907
+    },
+    {
+      "id": "301385",
+      "title": "تیتراژ پایانی قصه های آقای حکایتی",
+      "genre": "cartoon",
+      "audio": "cartoon/301385.mp3",
+      "text": "cartoon/301385.txt",
+      "size_kb": 646
+    },
+    {
+      "id": "305185",
+      "title": "نوروز",
+      "genre": "cartoon",
+      "audio": "cartoon/305185.mp3",
+      "text": "cartoon/305185.txt",
+      "size_kb": 733
+    },
+    {
+      "id": "301194",
+      "title": "واتو واتو",
+      "genre": "cartoon",
+      "audio": "cartoon/301194.mp3",
+      "text": "cartoon/301194.txt",
+      "size_kb": 645
+    },
+    {
+      "id": "305111",
+      "title": "دختر",
+      "genre": "cartoon",
+      "audio": "cartoon/305111.mp3",
+      "text": "cartoon/305111.txt",
+      "size_kb": 721
+    },
+    {
+      "id": "291694",
+      "title": "اعداد ململ",
+      "genre": "cartoon",
+      "audio": "cartoon/291694.mp3",
+      "text": "cartoon/291694.txt",
+      "size_kb": 726
+    },
+    {
+      "id": "300135",
+      "title": "دور دنیا در هشتاد روز",
+      "genre": "cartoon",
+      "audio": "cartoon/300135.mp3",
+      "text": "cartoon/300135.txt",
+      "size_kb": 267
+    },
+    {
+      "id": "298287",
+      "title": "حسنی دیگه گریه نکرد",
+      "genre": "cartoon",
+      "audio": "cartoon/298287.mp3",
+      "text": "cartoon/298287.txt",
+      "size_kb": 3104
+    },
+    {
+      "id": "248884",
+      "title": "بهار",
+      "genre": "cartoon",
+      "audio": "cartoon/248884.mp3",
+      "text": "cartoon/248884.txt",
+      "size_kb": 840
+    },
+    {
+      "id": "301367",
+      "title": "افسانه سه برادر",
+      "genre": "cartoon",
+      "audio": "cartoon/301367.mp3",
+      "text": "cartoon/301367.txt",
+      "size_kb": 532
+    },
+    {
+      "id": "288729",
+      "title": "تیتراژ کارتون زورو",
+      "genre": "cartoon",
+      "audio": "cartoon/288729.mp3",
+      "text": "cartoon/288729.txt",
+      "size_kb": 506
+    },
+    {
+      "id": "293945",
+      "title": "تیتراژ نقاش کوچولو",
+      "genre": "cartoon",
+      "audio": "cartoon/293945.mp3",
+      "text": "cartoon/293945.txt",
+      "size_kb": 400
+    },
+    {
+      "id": "295467",
+      "title": "نهضت شهادت",
+      "genre": "cartoon",
+      "audio": "cartoon/295467.mp3",
+      "text": "cartoon/295467.txt",
+      "size_kb": 1412
+    },
+    {
+      "id": "288419",
+      "title": "تیتراژ کارتون نل",
+      "genre": "cartoon",
+      "audio": "cartoon/288419.mp3",
+      "text": "cartoon/288419.txt",
+      "size_kb": 351
+    },
+    {
+      "id": "292804",
+      "title": "تیتراژ چارلی به مدرسه می رود",
+      "genre": "cartoon",
+      "audio": "cartoon/292804.mp3",
+      "text": "cartoon/292804.txt",
+      "size_kb": 204
+    },
+    {
+      "id": "298261",
+      "title": "حسنی و ببعی گل سر به هوا",
+      "genre": "cartoon",
+      "audio": "cartoon/298261.mp3",
+      "text": "cartoon/298261.txt",
+      "size_kb": 2767
+    },
+    {
+      "id": "288424",
+      "title": "تیتراژ کارتون پت و مت",
+      "genre": "cartoon",
+      "audio": "cartoon/288424.mp3",
+      "text": "cartoon/288424.txt",
+      "size_kb": 141
+    },
+    {
+      "id": "301234",
+      "title": "چوبین",
+      "genre": "cartoon",
+      "audio": "cartoon/301234.mp3",
+      "text": "cartoon/301234.txt",
+      "size_kb": 391
+    },
+    {
+      "id": "288449",
+      "title": "تیتراژ کارتون زی زی گولو",
+      "genre": "cartoon",
+      "audio": "cartoon/288449.mp3",
+      "text": "cartoon/288449.txt",
+      "size_kb": 717
+    },
+    {
+      "id": "291712",
+      "title": "تیتراژ پهلوانان پویا",
+      "genre": "cartoon",
+      "audio": "cartoon/291712.mp3",
+      "text": "cartoon/291712.txt",
+      "size_kb": 523
+    },
+    {
+      "id": "294670",
+      "title": "دنیای قشنگ (ترانه ی چیه و چرا)",
+      "genre": "cartoon",
+      "audio": "cartoon/294670.mp3",
+      "text": "cartoon/294670.txt",
+      "size_kb": 1002
+    },
+    {
+      "id": "291123",
+      "title": "هر کی یه کاری داره/ ترانه عموپورنگ",
+      "genre": "cartoon",
+      "audio": "cartoon/291123.mp3",
+      "text": "cartoon/291123.txt",
+      "size_kb": 910
+    },
+    {
+      "id": "288358",
+      "title": "تیتراژ کارتون کارآگاه گجت(با کلام)",
+      "genre": "cartoon",
+      "audio": "cartoon/288358.mp3",
+      "text": "cartoon/288358.txt",
+      "size_kb": 424
+    },
+    {
+      "id": "288445",
+      "title": "تیتراژ سریال اسکیپی",
+      "genre": "cartoon",
+      "audio": "cartoon/288445.mp3",
+      "text": "cartoon/288445.txt",
+      "size_kb": 311
+    },
+    {
+      "id": "292803",
+      "title": "تیتراژ خدا چه آفریده؟",
+      "genre": "cartoon",
+      "audio": "cartoon/292803.mp3",
+      "text": "cartoon/292803.txt",
+      "size_kb": 450
+    },
+    {
+      "id": "288443",
+      "title": "تیتراژ کارتون رابین هوود",
+      "genre": "cartoon",
+      "audio": "cartoon/288443.mp3",
+      "text": "cartoon/288443.txt",
+      "size_kb": 521
+    },
+    {
+      "id": "288447",
+      "title": "تیتراژ کارتون تن تن",
+      "genre": "cartoon",
+      "audio": "cartoon/288447.mp3",
+      "text": "cartoon/288447.txt",
+      "size_kb": 347
+    },
+    {
+      "id": "288351",
+      "title": "تیتراژ کارتونی جیمبو",
+      "genre": "cartoon",
+      "audio": "cartoon/288351.mp3",
+      "text": "cartoon/288351.txt",
+      "size_kb": 261
+    },
+    {
+      "id": "292806",
+      "title": "تیتراژ هیول آباد",
+      "genre": "cartoon",
+      "audio": "cartoon/292806.mp3",
+      "text": "cartoon/292806.txt",
+      "size_kb": 352
+    },
+    {
+      "id": "288426",
+      "title": "تیتراژ کارتون پروفسور بالتازار",
+      "genre": "cartoon",
+      "audio": "cartoon/288426.mp3",
+      "text": "cartoon/288426.txt",
+      "size_kb": 203
+    },
+    {
+      "id": "288417",
+      "title": "تیتراژ خونه مادر بزرگه",
+      "genre": "cartoon",
+      "audio": "cartoon/288417.mp3",
+      "text": "cartoon/288417.txt",
+      "size_kb": 524
+    },
+    {
+      "id": "291696",
+      "title": "تیتراژ همدلی شهر عسلی",
+      "genre": "cartoon",
+      "audio": "cartoon/291696.mp3",
+      "text": "cartoon/291696.txt",
+      "size_kb": 540
+    },
+    {
+      "id": "288248",
+      "title": "تیتراژ کارتون بامزی",
+      "genre": "cartoon",
+      "audio": "cartoon/288248.mp3",
+      "text": "cartoon/288248.txt",
+      "size_kb": 206
+    },
+    {
+      "id": "288280",
+      "title": "تیتراژ کارتون فوتبالیست ها",
+      "genre": "cartoon",
+      "audio": "cartoon/288280.mp3",
+      "text": "cartoon/288280.txt",
+      "size_kb": 357
+    },
+    {
+      "id": "291705",
+      "title": "تیتراژ آفتابگردون",
+      "genre": "cartoon",
+      "audio": "cartoon/291705.mp3",
+      "text": "cartoon/291705.txt",
+      "size_kb": 291
+    },
+    {
+      "id": "291709",
+      "title": "تیتراژ نقاشی نقاشی",
+      "genre": "cartoon",
+      "audio": "cartoon/291709.mp3",
+      "text": "cartoon/291709.txt",
+      "size_kb": 516
+    },
+    {
+      "id": "292807",
+      "title": "تیتراژ موفی",
+      "genre": "cartoon",
+      "audio": "cartoon/292807.mp3",
+      "text": "cartoon/292807.txt",
+      "size_kb": 370
+    },
+    {
+      "id": "288421",
+      "title": "تیتراژ کارتون پلنگ صورتی",
+      "genre": "cartoon",
+      "audio": "cartoon/288421.mp3",
+      "text": "cartoon/288421.txt",
+      "size_kb": 256
+    },
+    {
+      "id": "288241",
+      "title": "تیتراژ کارتون مدرسه والت",
+      "genre": "cartoon",
+      "audio": "cartoon/288241.mp3",
+      "text": "cartoon/288241.txt",
+      "size_kb": 508
+    },
+    {
+      "id": "282333",
+      "title": "چشم چشم دو ابرو",
+      "genre": "cartoon",
+      "audio": "cartoon/282333.mp3",
+      "text": "cartoon/282333.txt",
+      "size_kb": 482
+    },
+    {
+      "id": "236809",
+      "title": "تیتراژ کارتون آتش نشان",
+      "genre": "cartoon",
+      "audio": "cartoon/236809.mp3",
+      "text": "cartoon/236809.txt",
+      "size_kb": 895
+    },
+    {
+      "id": "298293",
+      "title": "حسنی مو فرفری",
+      "genre": "cartoon",
+      "audio": "cartoon/298293.mp3",
+      "text": "cartoon/298293.txt",
+      "size_kb": 3431
+    },
+    {
+      "id": "237799",
+      "title": "تیتراژ کارتون واندا و فضایی",
+      "genre": "cartoon",
+      "audio": "cartoon/237799.mp3",
+      "text": "cartoon/237799.txt",
+      "size_kb": 243
+    },
+    {
+      "id": "221700",
+      "title": "یکی بود یکی نبود",
+      "genre": "cartoon",
+      "audio": "cartoon/221700.mp3",
+      "text": "cartoon/221700.txt",
+      "size_kb": 697
+    },
+    {
+      "id": "234733",
+      "title": "جمعه به جمعه",
+      "genre": "cartoon",
+      "audio": "cartoon/234733.mp3",
+      "text": "cartoon/234733.txt",
+      "size_kb": 506
+    },
+    {
+      "id": "288290",
+      "title": "تیتراژ کارتون ماجراهای گالیوور",
+      "genre": "cartoon",
+      "audio": "cartoon/288290.mp3",
+      "text": "cartoon/288290.txt",
+      "size_kb": 331
+    },
+    {
+      "id": "282332",
+      "title": "گربه آوازه خوان",
+      "genre": "cartoon",
+      "audio": "cartoon/282332.mp3",
+      "text": "cartoon/282332.txt",
+      "size_kb": 1048
+    },
+    {
+      "id": "288293",
+      "title": "تیتراژ کارتون ماجراهای هاکلبری فین",
+      "genre": "cartoon",
+      "audio": "cartoon/288293.mp3",
+      "text": "cartoon/288293.txt",
+      "size_kb": 275
+    },
+    {
+      "id": "288404",
+      "title": "تیتراژ خاله قورباغه",
+      "genre": "cartoon",
+      "audio": "cartoon/288404.mp3",
+      "text": "cartoon/288404.txt",
+      "size_kb": 796
+    },
+    {
+      "id": "221699",
+      "title": "یه گلفروشم",
+      "genre": "cartoon",
+      "audio": "cartoon/221699.mp3",
+      "text": "cartoon/221699.txt",
+      "size_kb": 790
+    },
+    {
+      "id": "221669",
+      "title": "بهار نو مبارکه",
+      "genre": "cartoon",
+      "audio": "cartoon/221669.mp3",
+      "text": "cartoon/221669.txt",
+      "size_kb": 616
+    },
+    {
+      "id": "221703",
+      "title": "عصر به خیر بچه ها",
+      "genre": "cartoon",
+      "audio": "cartoon/221703.mp3",
+      "text": "cartoon/221703.txt",
+      "size_kb": 486
+    },
+    {
+      "id": "221693",
+      "title": "عید اومده دوباره",
+      "genre": "cartoon",
+      "audio": "cartoon/221693.mp3",
+      "text": "cartoon/221693.txt",
+      "size_kb": 597
+    },
+    {
+      "id": "221686",
+      "title": "بارون می یاد دوباره",
+      "genre": "cartoon",
+      "audio": "cartoon/221686.mp3",
+      "text": "cartoon/221686.txt",
+      "size_kb": 688
+    },
+    {
+      "id": "288312",
+      "title": "تیتراژ کارتون ایکیوـ سان",
+      "genre": "cartoon",
+      "audio": "cartoon/288312.mp3",
+      "text": "cartoon/288312.txt",
+      "size_kb": 486
+    },
+    {
+      "id": "221666",
+      "title": "بهار بهار بهاره",
+      "genre": "cartoon",
+      "audio": "cartoon/221666.mp3",
+      "text": "cartoon/221666.txt",
+      "size_kb": 557
+    },
+    {
+      "id": "221696",
+      "title": "امروز یه روزه یه روز تازه",
+      "genre": "cartoon",
+      "audio": "cartoon/221696.mp3",
+      "text": "cartoon/221696.txt",
+      "size_kb": 800
+    },
+    {
+      "id": "221692",
+      "title": "ما دونه قشنگیم",
+      "genre": "cartoon",
+      "audio": "cartoon/221692.mp3",
+      "text": "cartoon/221692.txt",
+      "size_kb": 858
+    },
+    {
+      "id": "34270",
+      "title": "ترانه های عموپورنگ «نونوایی گل و بلبل»",
+      "genre": "cartoon",
+      "audio": "cartoon/34270.mp3",
+      "text": "cartoon/34270.txt",
+      "size_kb": 652
+    },
+    {
+      "id": "288320",
+      "title": "تیتراژ کارتون رامکال",
+      "genre": "cartoon",
+      "audio": "cartoon/288320.mp3",
+      "text": "cartoon/288320.txt",
+      "size_kb": 478
+    },
+    {
+      "id": "288212",
+      "title": "تیتراژ کارتون بابا لنگ دراز",
+      "genre": "cartoon",
+      "audio": "cartoon/288212.mp3",
+      "text": "cartoon/288212.txt",
+      "size_kb": 388
+    },
+    {
+      "id": "187629",
+      "title": "تیتراژ برنامه تلویزیونی کلاه قرمزی",
+      "genre": "cartoon",
+      "audio": "cartoon/187629.mp3",
+      "text": "cartoon/187629.txt",
+      "size_kb": 1094
+    },
+    {
+      "id": "221638",
+      "title": "روز خوب",
+      "genre": "cartoon",
+      "audio": "cartoon/221638.mp3",
+      "text": "cartoon/221638.txt",
+      "size_kb": 387
+    },
+    {
+      "id": "34302",
+      "title": "ترانه های عموپورنگ «درخت سبز شهرمون»",
+      "genre": "cartoon",
+      "audio": "cartoon/34302.mp3",
+      "text": "cartoon/34302.txt",
+      "size_kb": 696
+    },
+    {
+      "id": "33884",
+      "title": "انیمیشن کورالاین",
+      "genre": "cartoon",
+      "audio": "cartoon/33884.mp3",
+      "text": "cartoon/33884.txt",
+      "size_kb": 1006
+    },
+    {
+      "id": "34275",
+      "title": "ترانه های عموپورنگ، تیتراژ «محله گل و بلبل»",
+      "genre": "cartoon",
+      "audio": "cartoon/34275.mp3",
+      "text": "cartoon/34275.txt",
+      "size_kb": 599
     }
   ]
 }
