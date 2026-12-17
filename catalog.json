@@ -35,6 +35,11 @@
       "id": "audiobooks",
       "title": "کتاب‌های صوتی",
       "count": 186
+    },
+    {
+      "id": "traditional",
+      "title": "سنتی",
+      "count": 45
     }
   ],
   "tracks": [
@@ -6341,6 +6346,366 @@
       "audio": "audiobooks/631392_2.mp3",
       "text": "audiobooks/631392.txt",
       "size_kb": 425
+    },
+    {
+      "id": "497607",
+      "title": "روندینو",
+      "genre": "traditional",
+      "audio": "traditional/497607.mp3",
+      "text": "traditional/497607.txt",
+      "size_kb": 483
+    },
+    {
+      "id": "578005",
+      "title": "بندباز",
+      "genre": "traditional",
+      "audio": "traditional/578005.mp3",
+      "text": "traditional/578005.txt",
+      "size_kb": 353
+    },
+    {
+      "id": "464689_1",
+      "title": "سگ و استخوان (قسمت 1)",
+      "genre": "traditional",
+      "audio": "traditional/464689_1.mp3",
+      "text": "traditional/464689.txt",
+      "size_kb": 733
+    },
+    {
+      "id": "552294",
+      "title": "بانوی بهشت",
+      "genre": "traditional",
+      "audio": "traditional/552294.mp3",
+      "text": "traditional/552294.txt",
+      "size_kb": 1080
+    },
+    {
+      "id": "503496_1",
+      "title": "از سنگ تا ستاره (قسمت 1)",
+      "genre": "traditional",
+      "audio": "traditional/503496_1.mp3",
+      "text": "traditional/503496.txt",
+      "size_kb": 832
+    },
+    {
+      "id": "488514_1",
+      "title": "مادربزرگ (قسمت 1)",
+      "genre": "traditional",
+      "audio": "traditional/488514_1.mp3",
+      "text": "traditional/488514.txt",
+      "size_kb": 636
+    },
+    {
+      "id": "464689_2",
+      "title": "سگ و استخوان (قسمت 2)",
+      "genre": "traditional",
+      "audio": "traditional/464689_2.mp3",
+      "text": "traditional/464689.txt",
+      "size_kb": 750
+    },
+    {
+      "id": "470168",
+      "title": "دعای تحویل سال",
+      "genre": "traditional",
+      "audio": "traditional/470168.mp3",
+      "text": "traditional/470168.txt",
+      "size_kb": 1575
+    },
+    {
+      "id": "488514_2",
+      "title": "مادربزرگ (قسمت 2)",
+      "genre": "traditional",
+      "audio": "traditional/488514_2.mp3",
+      "text": "traditional/488514.txt",
+      "size_kb": 628
+    },
+    {
+      "id": "464500",
+      "title": "فصل بهار",
+      "genre": "traditional",
+      "audio": "traditional/464500.mp3",
+      "text": "traditional/464500.txt",
+      "size_kb": 1173
+    },
+    {
+      "id": "531142",
+      "title": "باغ بی پاییز",
+      "genre": "traditional",
+      "audio": "traditional/531142.mp3",
+      "text": "traditional/531142.txt",
+      "size_kb": 1740
+    },
+    {
+      "id": "464503",
+      "title": "هفت سین",
+      "genre": "traditional",
+      "audio": "traditional/464503.mp3",
+      "text": "traditional/464503.txt",
+      "size_kb": 1336
+    },
+    {
+      "id": "553669_1",
+      "title": "گنجشک ناز و کوچک (قسمت 1)",
+      "genre": "traditional",
+      "audio": "traditional/553669_1.mp3",
+      "text": "traditional/553669.txt",
+      "size_kb": 1207
+    },
+    {
+      "id": "560548",
+      "title": "سلطان جنگل",
+      "genre": "traditional",
+      "audio": "traditional/560548.mp3",
+      "text": "traditional/560548.txt",
+      "size_kb": 556
+    },
+    {
+      "id": "560549",
+      "title": "دلفین",
+      "genre": "traditional",
+      "audio": "traditional/560549.mp3",
+      "text": "traditional/560549.txt",
+      "size_kb": 536
+    },
+    {
+      "id": "531146",
+      "title": "باغ سبز شعرها",
+      "genre": "traditional",
+      "audio": "traditional/531146.mp3",
+      "text": "traditional/531146.txt",
+      "size_kb": 759
+    },
+    {
+      "id": "553669_2",
+      "title": "گنجشک ناز و کوچک (قسمت 2)",
+      "genre": "traditional",
+      "audio": "traditional/553669_2.mp3",
+      "text": "traditional/553669.txt",
+      "size_kb": 1252
+    },
+    {
+      "id": "503496_2",
+      "title": "از سنگ تا ستاره (قسمت 2)",
+      "genre": "traditional",
+      "audio": "traditional/503496_2.mp3",
+      "text": "traditional/503496.txt",
+      "size_kb": 844
+    },
+    {
+      "id": "415604_1",
+      "title": "پنجره های شادی 4 (قسمت 1)",
+      "genre": "traditional",
+      "audio": "traditional/415604_1.mp3",
+      "text": "traditional/415604.txt",
+      "size_kb": 949
+    },
+    {
+      "id": "415604_2",
+      "title": "پنجره های شادی 4 (قسمت 2)",
+      "genre": "traditional",
+      "audio": "traditional/415604_2.mp3",
+      "text": "traditional/415604.txt",
+      "size_kb": 787
+    },
+    {
+      "id": "340096",
+      "title": "گنجشکک ناز و کوچک",
+      "genre": "traditional",
+      "audio": "traditional/340096.mp3",
+      "text": "traditional/340096.txt",
+      "size_kb": 1221
+    },
+    {
+      "id": "415604_3",
+      "title": "پنجره های شادی 4 (قسمت 3)",
+      "genre": "traditional",
+      "audio": "traditional/415604_3.mp3",
+      "text": "traditional/415604.txt",
+      "size_kb": 740
+    },
+    {
+      "id": "451308",
+      "title": "رنگین کمان کودکان",
+      "genre": "traditional",
+      "audio": "traditional/451308.mp3",
+      "text": "traditional/451308.txt",
+      "size_kb": 1205
+    },
+    {
+      "id": "464694_1",
+      "title": "سفر (قسمت 1)",
+      "genre": "traditional",
+      "audio": "traditional/464694_1.mp3",
+      "text": "traditional/464694.txt",
+      "size_kb": 726
+    },
+    {
+      "id": "415604_4",
+      "title": "پنجره های شادی 4 (قسمت 4)",
+      "genre": "traditional",
+      "audio": "traditional/415604_4.mp3",
+      "text": "traditional/415604.txt",
+      "size_kb": 572
+    },
+    {
+      "id": "488504_1",
+      "title": "زمین پاک (قسمت 1)",
+      "genre": "traditional",
+      "audio": "traditional/488504_1.mp3",
+      "text": "traditional/488504.txt",
+      "size_kb": 1142
+    },
+    {
+      "id": "415604_5",
+      "title": "پنجره های شادی 4 (قسمت 5)",
+      "genre": "traditional",
+      "audio": "traditional/415604_5.mp3",
+      "text": "traditional/415604.txt",
+      "size_kb": 479
+    },
+    {
+      "id": "464487",
+      "title": "لباس نو",
+      "genre": "traditional",
+      "audio": "traditional/464487.mp3",
+      "text": "traditional/464487.txt",
+      "size_kb": 1569
+    },
+    {
+      "id": "450323_1",
+      "title": "باران و سلام سبز (قسمت 1)",
+      "genre": "traditional",
+      "audio": "traditional/450323_1.mp3",
+      "text": "traditional/450323.txt",
+      "size_kb": 824
+    },
+    {
+      "id": "343042",
+      "title": "ورزش",
+      "genre": "traditional",
+      "audio": "traditional/343042.mp3",
+      "text": "traditional/343042.txt",
+      "size_kb": 1396
+    },
+    {
+      "id": "416255_1",
+      "title": "پنجره های شادی 5 (قسمت 1)",
+      "genre": "traditional",
+      "audio": "traditional/416255_1.mp3",
+      "text": "traditional/416255.txt",
+      "size_kb": 797
+    },
+    {
+      "id": "450323_2",
+      "title": "باران و سلام سبز (قسمت 2)",
+      "genre": "traditional",
+      "audio": "traditional/450323_2.mp3",
+      "text": "traditional/450323.txt",
+      "size_kb": 760
+    },
+    {
+      "id": "340083",
+      "title": "ستاره",
+      "genre": "traditional",
+      "audio": "traditional/340083.mp3",
+      "text": "traditional/340083.txt",
+      "size_kb": 1470
+    },
+    {
+      "id": "340412",
+      "title": "ای ایران",
+      "genre": "traditional",
+      "audio": "traditional/340412.mp3",
+      "text": "traditional/340412.txt",
+      "size_kb": 1072
+    },
+    {
+      "id": "416255_2",
+      "title": "پنجره های شادی 5 (قسمت 2)",
+      "genre": "traditional",
+      "audio": "traditional/416255_2.mp3",
+      "text": "traditional/416255.txt",
+      "size_kb": 640
+    },
+    {
+      "id": "488504_2",
+      "title": "زمین پاک (قسمت 2)",
+      "genre": "traditional",
+      "audio": "traditional/488504_2.mp3",
+      "text": "traditional/488504.txt",
+      "size_kb": 1130
+    },
+    {
+      "id": "464694_2",
+      "title": "سفر (قسمت 2)",
+      "genre": "traditional",
+      "audio": "traditional/464694_2.mp3",
+      "text": "traditional/464694.txt",
+      "size_kb": 705
+    },
+    {
+      "id": "450314_1",
+      "title": "سلام من (قسمت 1)",
+      "genre": "traditional",
+      "audio": "traditional/450314_1.mp3",
+      "text": "traditional/450314.txt",
+      "size_kb": 1050
+    },
+    {
+      "id": "416255_3",
+      "title": "پنجره های شادی 5 (قسمت 3)",
+      "genre": "traditional",
+      "audio": "traditional/416255_3.mp3",
+      "text": "traditional/416255.txt",
+      "size_kb": 564
+    },
+    {
+      "id": "416255_4",
+      "title": "پنجره های شادی 5 (قسمت 4)",
+      "genre": "traditional",
+      "audio": "traditional/416255_4.mp3",
+      "text": "traditional/416255.txt",
+      "size_kb": 506
+    },
+    {
+      "id": "450314_2",
+      "title": "سلام من (قسمت 2)",
+      "genre": "traditional",
+      "audio": "traditional/450314_2.mp3",
+      "text": "traditional/450314.txt",
+      "size_kb": 1047
+    },
+    {
+      "id": "415604_6",
+      "title": "پنجره های شادی 4 (قسمت 6)",
+      "genre": "traditional",
+      "audio": "traditional/415604_6.mp3",
+      "text": "traditional/415604.txt",
+      "size_kb": 513
+    },
+    {
+      "id": "464520",
+      "title": "پدربزرگ",
+      "genre": "traditional",
+      "audio": "traditional/464520.mp3",
+      "text": "traditional/464520.txt",
+      "size_kb": 1846
+    },
+    {
+      "id": "464507",
+      "title": "پدربزرگ",
+      "genre": "traditional",
+      "audio": "traditional/464507.mp3",
+      "text": "traditional/464507.txt",
+      "size_kb": 777
+    },
+    {
+      "id": "464492",
+      "title": "دید و بازدید",
+      "genre": "traditional",
+      "audio": "traditional/464492.mp3",
+      "text": "traditional/464492.txt",
+      "size_kb": 1500
     }
   ]
 }
